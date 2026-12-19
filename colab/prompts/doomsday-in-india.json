@@ -1,0 +1,38 @@
+{
+  "slug": "doomsday-in-india",
+  "notes": "Batch 02: Doomsday in India. Visual parody cut featuring squircle Doom Raja, Bunty, Pappu Ji, auto-rickshaw traffic, rent-deposit broker, 10-min delivery rider, and tapri chai finale.",
+  "panels": [
+    {
+      "name": "scene-01-doom-arrival",
+      "ref": "style-references/ref-01-grumpy-bull.jpg",
+      "ip_scale": 0.42,
+      "aspect": "1:1",
+      "seed": 301,
+      "prompt": "chubby squircle armored cartoon villain badger character wearing a dark emerald green hooded cape, sleek flat steel faceplate mask, and glowing green gauntlets, striking a dramatic arms-raised apocalypse pose stepping out of glowing green smoke on an Indian city street; right beside him in bumper-to-bumper traffic, annoyed green-and-yellow auto-rickshaws and a scooter honk impatiently while a highway sign in muted green says SILK BOARD 2 HRS, clean muted twilight sky in top 28 percent"
+    },
+    {
+      "name": "scene-02-boss-call",
+      "ref": "characters/bunty.png",
+      "ip_scale": 0.52,
+      "aspect": "1:1",
+      "seed": 302,
+      "prompt": "split foreground street cafe scene under swirling purple lightning clouds: left background squircle emerald-hooded steel-masked villain blasting dramatic green energy beams into the sky; foreground center white-and-grey squircle pigeon Bunty in casual sweater sitting calmly with cutting chai staring deadpan at a small open laptop; foreground right squircle bespectacled tortoise uncle Pappu Ji in cream kurta casually showing off his smartphone smugly, clean dark muted purple sky in top 28 percent"
+    },
+    {
+      "name": "scene-03-upi-rent-clash",
+      "ref": "style-references/ref-06-derpy-dog.jpg",
+      "ip_scale": 0.38,
+      "aspect": "1:1",
+      "seed": 303,
+      "prompt": "cramped Indian apartment gate under fading purple portal sky: left squircle emerald-hooded steel-masked villain looking stunned gripping his metal helmet; center grinning squircle broker tortoise-crocodile character in mustard shirt holding huge house key ring and pointing at a small white tabletop QR payment scanner standee; right fast red scooter food delivery character zipping straight past the villain holding an insulated delivery box, clean muted beige-grey background in top 28 percent"
+    },
+    {
+      "name": "scene-04-tapri-defeat",
+      "ref": "characters/bunty.png",
+      "ip_scale": 0.55,
+      "aspect": "1:1",
+      "seed": 304,
+      "prompt": "cozy evening Indian roadside chai tapri bench in warm muted dusk colors: left squircle emerald-hooded villain slumped casually on a plastic crate with his metal mask pushed up onto his forehead looking exhausted, holding a small steaming glass of cutting chai and biscuit; right squircle white-and-grey pigeon Bunty relaxing on a wooden bench holding his own cutting chai glass giving deadpan half-lidded side-eye, tiny faded portal crack high in far sky, clean uncluttered top 28 percent"
+    }
+  ]
+}

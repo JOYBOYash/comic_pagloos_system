@@ -1,120 +1,123 @@
-# Carousel Generator Kit
+# Pagloo Comic Universe (PCU) — Comic Carousel & Reel Machine
 
-A local, free, code-only Instagram carousel generator — built around one
-signature style: **Activate ("The Graphic Effect")**.
+Automated Instagram **1:1 Comic Carousel + 9:16 Vertical Reel** generator for **Pagloo Comic Universe (PCU)**.
 
-One giant bold-grotesque thought per card, one red moment, oceans of whitespace.
-Everything is painted procedurally in code — no API keys, no image services, no
-cost per slide. Copy is written with a built-in copywriting operating system so
-every set flows as one continuous story.
+Inspired by `@theodd1sout`'s clean comic pacing (`4 story slides` with 1–6 separated manga panels per slide + `1 summary 2×2 grid` = **5 slides**), illustrated in PCU's original chunky **squircle** cel-shaded cast, fueled by Indian cultural comedy, *Kapil Sharma Show*-style satire, and live Google Trends India (`geo=IN`) in conversational Hinglish.
 
-![example](carousel/output/activate-laziness-myth/01.png)
+---
 
-## What you get
+## Features
 
-- **One locked style (Activate)** — every card identical in structure:
-  - fixed type scale: **84px headline · 28px subtitle · 20px micro-caps source**
-  - one sentence per card, **12 words max**
-  - exactly **one red moment** per slide (`**text**` = white on red block,
-    `*text*` = plain red type)
-  - off-white paper `#F1F1F0`, ink `#1A1A1A`, red `#E5301A`
-  - page number top-left, © top-right, handle + tagline footer
-- **Verified-fact workflow** — numbers come from primary sources and are cited
-  on-slide in a small tracked-caps credit line.
-- **Fully offline rendering** — Python + Playwright paint each 1080×1350 (4:5)
-  PNG from an HTML template. Internet is only needed the first time (fonts).
+- **Dual Output in One Command**: Every `test` and `create` run exports **both**:
+  - **5 Carousel Slides (`01.png`–`05.png`, `1080×1080`)** + **`caption.txt`** (Pillow 2×-supersampled manga grids: `split_v`, `split_h`, `manga_3_*`, `grid_2x2`, `manga_4_*`, `manga_5_*`, `manga_6_*`)
+  - **9:16 Vertical Reel (`reel.mp4`, `1080×1920`, 30 fps)** featuring rounded comic cards, reading-paced word-by-word bubble typing, alternating vertical backgrounds, lowered ducked BGM, and synced meme SFX (zero TTS voices required).
+- **Emotional Speech Bubbles & Crisp Signage**: Supports `normal`, `angry`, `shout`, `panic`, `whisper`, `smug`, `thought`, inline `*word*` red emphasis, `sfx[]`, and `signs[]` brand/price overlays (`"OVR"`, `"₹800"`).
+- **Free Unlimited Art Backend**: Included [`colab/PCU_Colab_Art_Machine.ipynb`](colab/PCU_Colab_Art_Machine.ipynb) runs `SDXL 1.0 + IP-Adapter Plus + PCU Squircle LoRA` on Google Colab's free 15 GB T4 GPU (`0 GB` local weights). Optional Gemini API fallback via `carousel/scripts/pcu_art_gen.py`.
+- **Anti-Repeat & Comedy Memory**:
+  - [`topics-repo.md`](topics-repo.md) prevents topic/angle repeats across a 90-post rolling window.
+  - [`humour-repo.md`](humour-repo.md) tracks psychological comedy engines, Indian pulse triggers, and batch performance notes so you replicate *why* jokes land without cloning reference skits.
 
-## Setup (once)
+---
 
-You need Python 3.10+. Then:
+## Quick Start (Clone & Run in 60 Seconds)
+
+### 1. Prerequisites
+- **Python 3.10+**
+- Optional (for Linux/macOS): place `comicbd.ttf` / `comic.ttf` in `carousel/assets/fonts/` for identical comic lettering (Windows uses `C:/Windows/Fonts/comicbd.ttf` automatically; Linux falls back cleanly to system fonts).
+
+### 2. Install Dependencies
+```bash
+git clone <your-repo-url>
+cd comic_pagloos
+
+python -m venv .venv
+# Windows:
+.venv\Scripts\activate
+# macOS / Linux:
+# source .venv/bin/activate
+
+pip install -r requirements.txt
+```
+
+### 3. Test-Render an Included Comic + Reel Right Away
+Three complete example scripts and panel sets are already included (`avengers-10k-ticket`, `doomsday-in-india`, `office-wrapped-2026`), so you can run a build immediately with **zero API keys**:
 
 ```bash
-pip install playwright
-playwright install chromium
+python carousel/scripts/carousel_run.py test --content carousel/content/office-wrapped-2026.json
 ```
 
-That's it. No `.env`, no keys, no accounts.
+Outputs `01.png`–`05.png`, `caption.txt`, and `reel.mp4` into `carousel/test-output/<timestamp>-pcu-office-wrapped-2026/`.
+*(Pass `--no-reel` if you only want the 5 PNG carousel slides.)*
 
-## Quick start (manual flow)
+---
 
-```bash
-# 1. Create a run folder with a starter plan
-python carousel/scripts/carousel_run.py init "why you feel lazy"
+## Optional Media Assets for Reels (`videos/`)
 
-# 2. Edit plan.json — write your copy into the scaffold
-#    (6 slides pre-structured as hook -> proof -> mechanism -> recognition -> fix -> CTA)
+Large `.mp4` backgrounds and third-party `.mp3` audio files are excluded via `.gitignore` to keep the repository lightweight. Add your own royalty-free files locally:
 
-# 3. Build all slides
-python carousel/scripts/carousel_run.py build carousel/runs/<run-folder-name>
-```
+- **`videos/backgrounds/`**: Drop 9:16 `.mp4` loops (`bg1.mp4`, `bg2.mp4`, etc.). `carousel_reel.py` automatically alternates across them per batch. *(If empty, a built-in procedural kinetic backdrop is used automatically.)*
+- **`videos/bgms/`**: Drop `.mp3`/`.wav` comedy music tracks. Lowered automatically (`0.16` gain) and ducked whenever SFX fire.
+- **`videos/sfx/`**: Drop meme/comic SFX `.mp3`/`.wav` files (see [`videos/sfx/README.md`](videos/sfx/README.md) for expected cue names like `whoosh`, `soft-tap`, `funny-vine-boom`, `error`, `failure-trumpet`). Missing SFX are skipped gracefully.
 
-Final PNGs land in `carousel/output/<slug>/01.png … 06.png`, ready to post.
+---
 
-### Editing `plan.json`
+## Creating Your Own Comic & Reel
 
-Plan-level fields:
+1. **Check Live India Trends & Memory**:
+   ```bash
+   python carousel/scripts/pcu_trends.py
+   python carousel/scripts/carousel_run.py check "your topic" --angle "your sarcastic angle"
+   ```
+   Review [`topics-repo.md`](topics-repo.md) and [`humour-repo.md`](humour-repo.md) first.
 
-| field | meaning |
-|---|---|
-| `handle` | footer bold line (default `@activ8`) |
-| `tagline` | footer italic line (default `activate your own potential`) |
-| `slug` | output folder name |
+2. **Generate Panel Artwork (Free Colab T4 — Recommended)**:
+   - Write a prompt manifest `colab/prompts/<slug>.json` (see [`colab/prompts/office-wrapped-2026.json`](colab/prompts/office-wrapped-2026.json)).
+   - Open [`colab/PCU_Colab_Art_Machine.ipynb`](colab/PCU_Colab_Art_Machine.ipynb) in Google Colab (**T4 GPU**), upload `carousel/assets/style-references/*` + `carousel/assets/characters/*` once (optionally train the 1-time `pcu_style_lora.safetensors` in Cell 7), run Cell 6 with your manifest, and unzip into `carousel/content/art/<slug>/`.
+   - *Optional Gemini API path*: copy `.env.example` to `.env`, set `GEMINI_API_KEY`, and run `python carousel/scripts/pcu_art_gen.py --content carousel/content/<slug>.json`.
 
-Each slide:
+3. **Write Script & Compose**:
+   - Create `carousel/content/<slug>.json` following [`carousel/knowledge/00-how-to-run.md`](carousel/knowledge/00-how-to-run.md).
+   - Preview without logging:
+     ```bash
+     python carousel/scripts/carousel_run.py test --content carousel/content/<slug>.json
+     ```
+   - Export production batch (writes `carousel/output/batch-NN/pcu-<slug>/` and appends to `topics-repo.md`):
+     ```bash
+     python carousel/scripts/carousel_run.py create --content carousel/content/<slug>.json
+     ```
+   - Re-render just a Reel anytime:
+     ```bash
+     python carousel/scripts/carousel_reel.py --content carousel/content/<slug>.json
+     ```
 
-| field | meaning |
-|---|---|
-| `headline` | the whole slide. `\n` splits stacked lines; `**text**` = white on red block, `*text*` = red type |
-| `subtitle` | optional gray supporting line |
-| `content.note` | list with one source citation string (keep it under ~58 chars so it fits one line) |
-| `bg_seed` | unique per slide — never reuse a seed within a set |
+---
 
-Rules baked into the template: one sentence per card (12 words max), every
-headline line ≤ ~17 characters (break into more lines instead of resizing),
-and a `**highlight**` must never cross a `\n` line break — give each line its
-own marks.
-
-## Using it with Claude (the easy way)
-
-This repo ships with a ready-made skill at
-[`.claude/skills/carousel/`](.claude/skills/carousel/). If you open this folder
-in Claude Code (or Claude Desktop with a project), the skill registers
-automatically — just say:
-
-> make a carousel about <your topic>
-
-and it handles everything: research with verified sources, copy per the
-copywriting OS, plan, build, and a visual check of every exported PNG.
-
-## Creating your own template
-
-Activate is the only bundled style, but the kit is template-agnostic. The
-playbook for turning any reference design (a screenshot, a poster) into a new
-template is in
-[`carousel/knowledge/new-style-from-a-sheet.md`](carousel/knowledge/new-style-from-a-sheet.md).
-Build it as a *second* template alongside Activate — never modify Activate.
-
-## Repo layout
+## Repository Structure
 
 ```
-├── .claude/skills/carousel/   skill registration (auto-loads in Claude sessions)
-│   └── SKILL.md               the operating manual the AI follows
-├── carousel/
-│   ├── scripts/               orchestrator, renderer, template, config
-│   ├── knowledge/             copywriting OS, style specs, how-to-run docs
-│   ├── assets/                style reference sheets (input material)
-│   ├── runs/                  one run per carousel: plan.json + working files
-│   └── output/                final PNGs, ready to post
+├── AGENTS.md                        Master agent contract & build rules
+├── README.md                        This guide
+├── requirements.txt                 Minimal Python deps (Pillow, NumPy, imageio-ffmpeg)
+├── .env.example                     Optional Gemini API key template
+├── topics-repo.md                   90-post topic & angle anti-repeat log
+├── humour-repo.md                   Living comedy psychology & retention log
+├── .claude/skills/                  Workflow prompts (carousel, pcu-ideate, pcu-scriptwriter, pcu-art-direction)
+├── colab/
+│   ├── PCU_Colab_Art_Machine.ipynb  Free T4 GPU SDXL + IP-Adapter + LoRA generator
+│   └── prompts/                     Per-comic Colab prompt manifests
+├── videos/
+│   ├── backgrounds/                 Drop your 9:16 looping .mp4 backdrops (gitignored)
+│   ├── bgms/                        Drop your comedy .mp3 tracks (gitignored)
+│   └── sfx/                         Drop your comic SFX .mp3 cues (gitignored)
+└── carousel/
+    ├── assets/
+    │   ├── style-references/        6 immutable visual-style reference sheets
+    │   ├── characters/              PCU character sheets (bunty, guddu, chinki, babloo, dadi-maa)
+    │   └── branding/                Channel avatar assets
+    ├── content/                     Example comic JSON scripts + panel artwork plates
+    ├── knowledge/                   Visual law, PCU cast bible, story engine, Hinglish sarcasm bank
+    ├── scripts/                     carousel_run.py, carousel_render.py, carousel_reel.py, pcu_trends.py, pcu_art_gen.py
+    ├── runs/                        Local build cache (gitignored)
+    ├── test-output/                 Local test renders (gitignored)
+    └── output/                      Production batch exports (gitignored)
 ```
-
-## Example
-
-`carousel/output/activate-laziness-myth/` is a finished 6-slide set built with
-this kit ("You're not lazy. You're avoiding a feeling.") — look at it to see
-the exact house style.
-
-## Requirements
-
-- Python 3.10+
-- Playwright + Chromium (`pip install playwright && playwright install chromium`)
-- Internet on first render (Google Fonts); after fonts cache, everything is local

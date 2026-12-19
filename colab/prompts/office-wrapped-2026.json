@@ -1,0 +1,38 @@
+{
+  "slug": "office-wrapped-2026",
+  "notes": "Batch 03: '2026 OFFICE WRAPPED' new POV Wrapped stat-card format featuring squircle Chinki & Bunty. Alternating bg3.mp4 + upbeat ironic BGM + SFX.",
+  "panels": [
+    {
+      "name": "scene-01-wrapped-launch",
+      "ref": "characters/chinki.png",
+      "ip_scale": 0.56,
+      "aspect": "1:1",
+      "seed": 501,
+      "prompt": "POV cozy Bengaluru apartment desk: left chunky squircle sage-green frog Chinki wearing black hoodie, round spectacles, BLR lanyard, and iced coffee excitedly pointing at an open glowing bright lime-and-purple laptop screen celebrating colorful confetti Wrapped UI cards reading '2026 WRAPPED'; right laptop screen close-up aesthetic angle showing goofy bright chart card '1,206x'; clean muted desk wall in top 28 percent"
+    },
+    {
+      "name": "scene-02-tracked-stats",
+      "ref": "characters/chinki.png",
+      "ip_scale": 0.52,
+      "aspect": "1:1",
+      "seed": 502,
+      "prompt": "dramatic over-the-shoulder split computer screen corner: upper background dual laptop screens showing two bright infographic cards — left purple card with job-briefcase search icon and '290 DAYS', right orange card with steaming noodle bowl icon and '189 CALLS'; foreground chunky squircle frog Chinki sweating nervously gripping his spectacles in sheer panic spilling coffee, clean muted wall in top 28 percent"
+    },
+    {
+      "name": "scene-03-ai-prompt-leak",
+      "ref": "characters/bunty.png",
+      "ip_scale": 0.50,
+      "aspect": "1:1",
+      "seed": 503,
+      "prompt": "Bengaluru WFH desk scene: left glowing bright teal laptop card showing a thermometer sick icon and wrench rupee icon; center squircle frog Chinki smiling awkwardly hiding keyboard; right chunky squircle grey-white pigeon Bunty in brown sweater leaning over holding a steaming cutting chai cup giving an ultra-deadpan smug side-eye, clean uncluttered wall in top 28 percent"
+    },
+    {
+      "name": "scene-04-happy-layoff",
+      "ref": "characters/chinki.png",
+      "ip_scale": 0.54,
+      "aspect": "1:1",
+      "seed": 504,
+      "prompt": "left half colorful bright festive laptop screen bursting with party confetti streamers and smiley badge reading '2027'; right half chunky squircle green frog Chinki in black hoodie sitting completely frozen with huge hollow deadpan eyes staring blankly at screen holding his blue BLR office ID card and empty coffee cup in shock, dim muted wall in top 28 percent"
+    }
+  ]
+}

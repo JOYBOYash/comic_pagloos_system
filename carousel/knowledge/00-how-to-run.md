@@ -1,73 +1,86 @@
-# 00 — How to run (read this first, Claude)
+# 00 — How to Run the Pagloo Machine
 
-This is the master flow for the Carousel Generator kit. When the user asks for a
-carousel, follow this exactly. The user should do almost nothing.
+The **Pagloo Comic Universe (PCU)** carousel pipeline builds clean 1:1 comic carousels inspired by `@theodd1sout` (`Dgh9eEUG4wA`), rendered in PCU's original squishy cel-shaded art style.
 
-**Default mode is LOCAL: no API, no key, no cost.** The paper is painted
-procedurally by `template-activate.html` itself; all type is code-rendered.
+## Pipeline Overview
 
-## Flow
-1. **Read the knowledge base**: `copywriting.md` (MANDATORY for all copy), then
-   `context.md` (the context system — MANDATORY: context is created PER TOPIC,
-   not global; it defines that topic's audience, angle and call-out rules so
-   copy stays relevant and never neutralizes), then
-   `structure.md`, `hooks.md`, `ctas.md`. Apply them.
-2. **No key needed.** Nothing here is paid.
-3. **One style only — Activate (The Graphic Effect)**:
-   `template-activate.html` + `"theme":"activate"`. One giant grotesque thought
-   per card, ONE red moment, oceans of whitespace. Spec: `style-activate.md`.
-   There are no other templates. When the user shares a new reference design,
-   build it as a SECOND template from their sheet
-   (`knowledge/new-style-from-a-sheet.md`) — never modify Activate.
-4. **Ask the user 3 questions** and wait: (1) topic or full script, (2) slide
-   count 5–6, (3) @handle + footer tagline.
-5. **Write the copy** — FIRST create the run's own context file
-   (`runs/<run-folder>/context.md`, see `knowledge/context.md`): topic angle,
-   this topic's audience, call-out + ban list, arc, facts. Then write the copy
-   **from that context** — per-topic audience, never another topic's angle.
-   The set flows as ONE continuous story: it opens with an action/hook/pain
-   point, every card hands
-   the reader to the next (each headline makes them need the next card), and the
-   last card closes with a CTA/takeaway that rounds everything off. Arc =
-   hook → proof → mechanism → recognition → counterintuitive fix → CTA.
-   **Defaults: one sentence per card, 12 words max** (hook/CTA can go shorter);
-   fixed type scale — headline 84px, subtitle 28px, source 20px micro-caps — so
-   keep every headline line ≤ ~17 characters (rebreak into more lines, never resize).
-   Build the plan and **show it for approval**.
-6. **Build it** — all free, all local:
-   - `python carousel/scripts/carousel_run.py init "<topic>"` → run folder + plan.json
-   - Edit `plan.json`: per slide set `headline` (stacked `\n` lines + one red
-     moment — `**word**` = white on red block, `*word*` = red text; never let a
-     `**span**` cross a `\n`), optional `subtitle`, `content.note` (gray source
-     citation), a unique `bg_seed`. Set `handle` + `tagline` once on the plan.
-   - `python carousel/scripts/carousel_run.py build <run-folder>`
-     (= `render` → `export`; nothing paid, nothing downloaded)
-   - **Look at every PNG** in `carousel/output/<slug>/` before showing the user;
-     fix overflow or flow and rebuild if needed.
-   - Draft a caption + hashtags (also flowing, also per `copywriting.md`).
+```
+1. Ideate   → 3 concepts (Trend Satire / Indian Adaptation / Evergreen Desi) + angles
+2. Check    → Verify against topics-repo.md (no repeats in 90-post window)
+3. Script   → Write carousel/content/<slug>.json (4 panels, dialogue, art briefs, caption)
+4. Art      → Export colab/prompts/<slug>.json → run Colab T4 (SDXL + IP-Adapter + PCU LoRA) → unzip to carousel/content/art/<slug>/
+5. Compose  → python carousel/scripts/carousel_run.py test|create --content <json>
+6. QA       → Open every PNG (01..05) to check bubbles, faces, borders, and 2×2 grid
+```
 
-   Repaint a slide's paper: change its `bg_seed`, then rebuild.
+## User Commands
 
-## Hard rules
-- Titles are code-rendered by the template — never AI text.
-- ONE style: Activate. Full spec in `style-activate.md`.
-- One thought per card; one sentence, 12 words max; exactly ONE red moment per slide.
-- The field is off-white paper `#F1F1F0` — no cards, charts, stickers, ghost
-  words or avatars. Nothing painted but the paper.
-- 5–6 slides; the set must flow as one continuous story (hook → CTA).
-- **No statistical notation, ever** (user rule): no `r = .62`, `n = 119`, p-values.
-  Numbers appear only inside plain sentences ("a meta-analysis of 691 studies").
-- Unique `bg_seed` per slide — never repeat a paper sheet.
-- Verify facts from a primary source; cite them in the tiny gray note.
-- Never delete `carousel/assets/styles/*` or the original reference images.
+| Trigger | Action | Output | Logged? |
+|---|---|---|---|
+| Ask for ideas / `"give me concepts"` / `"next carousel"` | Run `pcu-ideate`: pull India trends + check `topics-repo.md` + present **3 concepts & angles** + ask for input | Concept proposal in chat | No |
+| **`test`** (or `"test <slug>"`) | Build one PCU comic carousel into `carousel/test-output/<stamp>/` | `01.png`..`05.png` + `caption.txt` | **No** |
+| **`create carousels`** (or `"create <slug>"`) | Build into next `carousel/output/batch-NN/pcu-<slug>/` and append row to `topics-repo.md` | `01.png`..`05.png` + `caption.txt` + `manifest.json` | **Yes** |
 
-## Plan fields (per slide)
-`index, role (hook|body|cta), headline` (the whole slide — `\n` splits stacked
-lines, one red moment inside), `subtitle` (optional gray line),
-`content` — in this style used only to carry the source `note`
-(`{"type":"lines","items":[],"note":["Steel, 2007, Psychological Bulletin"]}`),
-`bg_seed`, `out_file`.
-Plan-level: `slug, topic, template` (`template-activate.html`), `handle`
-(footer bold line), `tagline` (footer italic line), `brand_label`, `canvas`, `slides`.
-`kicker`, `hero_word`, `ghost_word`, `cta_pill`, `cta_soft`, `microcopy`,
-`sticker`, `topic_tag` are unused in this style.
+## CLI Reference
+
+```bash
+# Check for topic/angle collisions in the last 90 posts
+python carousel/scripts/carousel_run.py check "panchayat binge" --angle "asking for season 6 at 3am"
+
+# Pull quick live Google Trends India RSS snapshot
+python carousel/scripts/pcu_trends.py
+
+# Generate missing panel art via Gemini API (gemini-nano-banana-2.1, requires GEMINI_API_KEY in .env)
+python carousel/scripts/pcu_art_gen.py --content carousel/content/<slug>.json
+
+# Render a test comic (not logged, not batched)
+python carousel/scripts/carousel_run.py test --content carousel/content/<slug>.json
+
+# Render a published batch comic (logged in topics-repo.md)
+python carousel/scripts/carousel_run.py create --content carousel/content/<slug>.json
+
+# Re-render an existing run folder after tweaking speech bubble text or positions
+python carousel/scripts/carousel_render.py carousel/runs/<run-folder>
+
+# Export a 9:16 comic Reel directly (alternating videos/backgrounds/ + lowered videos/bgms/ + videos/sfx/)
+python carousel/scripts/carousel_reel.py --content carousel/content/<slug>.json
+```
+
+## Content JSON Schema
+
+```jsonc
+{
+  "slug": "haunted-1bhk-bengaluru",
+  "title": "ROOMMATES",
+  "layout": "4plus1",                      // "4plus1" (5 slides, default) or "3plus1" (4 slides)
+  "handle": "@pagloouniverse",
+  "watermark": "",                         // keep empty; only @pagloouniverse handle is shown
+  "topic": "Bengaluru 1BHK hunting",
+  "angle": "Broker calls a literal bhoot a low-maintenance roommate who splits rent and makes Maggi",
+  "archetype": "cozy-horror-subversion",   // trend-satire | consumer-frustration | pop-escalation | cozy-horror | desi-slice
+  "characters": ["Bunty", "Broker Bhoot"],
+  "panels": [
+    {
+      "art": "carousel/content/art/haunted-1bhk-bengaluru/panel-01.png",
+      "bubbles": [
+        {
+          "text": "ONLY 14K RENT IN INDIRANAGAR?!",
+          "box": [0.07, 0.05, 0.86, 0.20],  // normalized [x, y, w, h] in art viewport
+          "tail": [0.42, 0.36]              // optional normalized [tx, ty] pointer toward speaker
+        }
+      ],
+      "signs": [],                          // optional crisp prop badges (e.g. "OVR", "₹800", "VIP")
+      "sfx": [],
+      "narration": ""
+    },
+    // ... panels 2, 3, 4 (Panel 4 ideally silent: bubbles: [])
+  ],
+  "caption": "Would you split rent with a ghost for 14k in Indiranagar?",
+  "hashtags": []
+}
+```
+
+## Non-Negotiables
+1. **Never put AI-generated text inside panel artwork**: Speech bubbles, SFX, and clean brand/price signs (`"OVR"`, `"₹800"`, `"VIP"` via `signs[]`) are always rendered razor-sharp by `carousel_render.py` on top of SDXL/Colab artwork.
+2. **Keep bubbles short**: max 10–12 words so Slide 5's 2×2 grid stays crisp and readable.
+3. **Open every PNG** after building (`01.png`–`05.png`) before delivering to the user.

@@ -1,0 +1,38 @@
+{
+  "slug": "avengers-10k-ticket",
+  "notes": "Visual parody cut: no Dadi Maa, leather-jacket squircle Guddu, auto-rickshaw arrival, flamboyant VIP queue, OVR lobby popcorn/empty-wallet fly, Bunty chai-samosa hall finale. Signage ('OVR', '₹800', 'VIP') is overlaid cleanly by carousel_render.py.",
+  "panels": [
+    {
+      "name": "scene-01-auto-vip",
+      "ref": "characters/guddu.png",
+      "ip_scale": 0.58,
+      "aspect": "1:1",
+      "seed": 201,
+      "prompt": "chubby amber-brown squircle squirrel cartoon character wearing a glossy black leather biker jacket and dark sunglasses, smug grin holding up a blank golden rectangular ticket card outside a sleek dark-navy cinema entrance marquee on the left, while a small green-and-yellow Indian three-wheeler auto-rickshaw drives away with tiny puff clouds on the street behind him, clean muted cream sky in top 28 percent"
+    },
+    {
+      "name": "scene-02-ranveer-queue",
+      "ref": "style-references/ref-01-grumpy-bull.jpg",
+      "ip_scale": 0.35,
+      "aspect": "1:1",
+      "seed": 202,
+      "prompt": "wide cartoon plaza outside a multiplex cinema, foreground left chubby amber squirrel in glossy black leather jacket jaw dropped in shock staring right at a packed velvet-rope queue of four flashy squircle cartoon animal characters wearing outrageous luxury Indian party outfits holding gold tickets: one flamboyant peacock-like character in neon pink floral velvet coat with yellow tinted shades and chunky gold chain, plus trendy characters holding designer shopping bags and a tiny selfie ring light, muted beige-plum background, clean uncluttered space in top 28 percent"
+    },
+    {
+      "name": "scene-03-ovr-wallet-fly",
+      "ref": "characters/guddu.png",
+      "ip_scale": 0.52,
+      "aspect": "1:1",
+      "seed": 203,
+      "prompt": "inside a modern multiplex cinema snack lobby, foreground counter: squircle squirrel in black leather jacket holding open a completely empty brown leather wallet as one tiny cartoon housefly buzzes out upward, while a navy-vested cinema staff animal character hands him a comically tiny striped popcorn cup next to a small blank white price tent card; background: other navy-vested cinema staff casually tossing cheap plastic keychains to a crowd of costumed cartoon animals, muted warm slate-purple interior, clean empty space in top 28 percent"
+    },
+    {
+      "name": "scene-04-hall-bunty",
+      "ref": "characters/bunty.png",
+      "ip_scale": 0.52,
+      "aspect": "1:1",
+      "seed": 204,
+      "prompt": "two chubby squircle cartoon animal characters sitting side by side in dim red-brown cinema seats bathed in soft blue movie screen glow: left seat amber squirrel in black leather jacket slumped completely deadpan traumatized clutching a tiny popcorn cup and tiny plastic keychain, right seat chunky white-and-grey cartoon pigeon wearing casual sweater happily sipping a small clay cup of steaming masala chai with a plate of golden triangular samosas on his lap side-eyeing the squirrel smugly, clean dark space in top 28 percent"
+    }
+  ]
+}

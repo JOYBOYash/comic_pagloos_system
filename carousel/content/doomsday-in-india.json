@@ -1,0 +1,250 @@
+{
+  "slug": "doomsday-in-india",
+  "title": "DOOMSDAY",
+  "handle": "@pagloouniverse",
+  "topic": "Doomsday supervillain arrives in India only to be defeated by Silk Board traffic, manager calls, rent deposits, and Monday chai",
+  "angle": "Show-Don't-Tell Indian reality parody: squircle Doom Raja opens a Doomsday portal and gets honked at in Silk Board traffic, ignored for a boss call + Sharma ji Mars flex, billed ₹25k deposit for opening a portal, and ends up splitting ₹10 cutting chai with Bunty",
+  "archetype": "pop-escalation",
+  "characters": ["Doom Raja", "Bunty", "Pappu Ji", "Broker Bhoot"],
+  "storyboard": {
+    "big_idea": "An unstoppable Doomsday supervillain lands in India expecting terror, and gets broken by everyday Indian traffic, corporate WFH, broker advance deposits, and 10-minute delivery chaos.",
+    "scenes": [
+      {
+        "slide": 1,
+        "scene": "Dramatic Portal Entry vs. Bumper-to-Bumper Auto Traffic",
+        "blocking": "Left: Doom Raja striking dramatic apocalypse pose in green smoke. Right: stuck green-yellow autos honking under SILK BOARD sign.",
+        "banter": "'AAJ DOOMSDAY HAI!! SAB KHATAM!!' -> 'BHAI SIDE HAT, GREEN LIGHT NIKAL JAYEGI.'"
+      },
+      {
+        "slide": 2,
+        "scene": "Apocalypse Laser Beams vs. WFH Manager & Uncle Flex",
+        "blocking": "Doom Raja blasts sky behind while Bunty checks laptop with chai and Pappu Ji smugly flexes smartphone.",
+        "banter": "'DHARTI KHATAM HONE WALI HAI!' -> 'MANAGER BOLA WORK FROM SHELTER KAR LO.' -> 'SHARMA JI KE BETE NE MARS PE 2BHK LE LIYA.'"
+      },
+      {
+        "slide": 3,
+        "scene": "Portal Opening Fees & 10-Min Delivery Priority",
+        "blocking": "Grinning broker holds QR standee for portal deposit, panicked Doom Raja grabs helmet, delivery scooter zips past.",
+        "banter": "'PORTAL KHOLNE KA ₹25K DEPOSIT LAGEGA.' -> 'APOCALYPSE MEIN BHI ADVANCE?!' -> 'BHAI 10-MIN DELIVERY HAI, SIDE HO.'"
+      },
+      {
+        "slide": 4,
+        "scene": "Defeated at the Chai Tapri",
+        "blocking": "Doom Raja with metal mask pushed up sipping cutting chai on plastic crate beside deadpan Bunty.",
+        "banter": "'YAHAN MONDAY KHUD HI DOOMSDAY HAI.' -> 'CHAI PEE LE BRO. BILL SPLIT KARTE HAIN.'"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "layout": "split_v",
+      "title": "DOOMSDAY",
+      "cells": [
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-01-doom-arrival.png",
+          "crop": [0.0, 0.02, 0.56, 0.98],
+          "centering": [0.46, 0.56],
+          "bubbles": [
+            {
+              "text": "AAJ *DOOMSDAY* HAI!!\nSAB KHATAM!!",
+              "emotion": "angry",
+              "box": [0.06, 0.04, 0.88, 0.16],
+              "tail": [0.48, 0.48]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-01-doom-arrival.png",
+          "crop": [0.44, 0.02, 1.0, 0.98],
+          "centering": [0.54, 0.56],
+          "bubbles": [
+            {
+              "text": "BHAI SIDE HAT,\n*GREEN* LIGHT NIKLEGI.",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.34, 0.56]
+            }
+          ],
+          "sfx": [
+            {
+              "text": "PEEP-PEEP!",
+              "pos": [0.78, 0.46],
+              "angle": -10,
+              "size": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "manga_3_top",
+      "cells": [
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-02-boss-call.png",
+          "crop": [0.0, 0.04, 0.46, 0.96],
+          "centering": [0.46, 0.54],
+          "bubbles": [
+            {
+              "text": "DHARTI *KHATAM*\nHONE WALI HAI!",
+              "emotion": "shout",
+              "box": [0.06, 0.04, 0.88, 0.18],
+              "tail": [0.48, 0.36]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-02-boss-call.png",
+          "crop": [0.30, 0.12, 0.72, 0.98],
+          "centering": [0.50, 0.56],
+          "bubbles": [
+            {
+              "text": "BOSS: *WORK FROM\nSHELTER* KAR LO.",
+              "emotion": "whisper",
+              "box": [0.06, 0.04, 0.88, 0.18],
+              "tail": [0.56, 0.42]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-02-boss-call.png",
+          "crop": [0.36, 0.22, 1.0, 0.98],
+          "centering": [0.62, 0.54],
+          "bubbles": [
+            {
+              "text": "SHARMA JI KE BETE NE TOH *MARS* PE 2BHK LE LIYA.",
+              "emotion": "smug",
+              "box": [0.06, 0.04, 0.88, 0.14],
+              "tail": [0.66, 0.36]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "manga_3_top",
+      "cells": [
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-03-upi-rent-clash.png",
+          "crop": [0.28, 0.04, 0.72, 0.96],
+          "centering": [0.50, 0.54],
+          "bubbles": [
+            {
+              "text": "PORTAL KA *₹25K*\nDEPOSIT LAGEGA!",
+              "emotion": "smug",
+              "box": [0.06, 0.04, 0.88, 0.18],
+              "tail": [0.52, 0.52]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-03-upi-rent-clash.png",
+          "crop": [0.0, 0.04, 0.44, 0.96],
+          "centering": [0.46, 0.56],
+          "bubbles": [
+            {
+              "text": "APOCALYPSE MEIN\nBHI *ADVANCE*?!",
+              "emotion": "panic",
+              "box": [0.06, 0.04, 0.88, 0.18],
+              "tail": [0.50, 0.42]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-03-upi-rent-clash.png",
+          "crop": [0.08, 0.26, 1.0, 0.98],
+          "centering": [0.54, 0.54],
+          "bubbles": [
+            {
+              "text": "BHAI *10-MIN* DELIVERY HAI, PORTAL HATAO!",
+              "box": [0.08, 0.04, 0.84, 0.15],
+              "tail": [0.76, 0.38]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "split_v",
+      "cells": [
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-04-tapri-defeat.png",
+          "crop": [0.0, 0.04, 0.52, 0.98],
+          "centering": [0.48, 0.56],
+          "bubbles": [
+            {
+              "text": "YAHAN *MONDAY*\nKHUD DOOMSDAY HAI.",
+              "emotion": "whisper",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.48, 0.46]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-04-tapri-defeat.png",
+          "crop": [0.48, 0.04, 1.0, 0.98],
+          "centering": [0.52, 0.56],
+          "bubbles": [
+            {
+              "text": "CHAI PEE LE BRO.\n*BILL SPLIT* KARTE HAIN.",
+              "emotion": "smug",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.52, 0.46]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "grid_2x2",
+      "title": "DOOMSDAY",
+      "footer": "@pagloouniverse",
+      "cells": [
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-01-doom-arrival.png",
+          "bubbles": [
+            {
+              "text": "AAJ *DOOMSDAY* HAI!!",
+              "emotion": "angry",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.24, 0.42]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-02-boss-call.png",
+          "bubbles": [
+            {
+              "text": "WORK FROM *SHELTER*.",
+              "emotion": "whisper",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.58, 0.48]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-03-upi-rent-clash.png",
+          "bubbles": [
+            {
+              "text": "PORTAL: *₹25K* ADVANCE!",
+              "emotion": "panic",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.22, 0.50]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/doomsday-in-india/scene-04-tapri-defeat.png",
+          "bubbles": [
+            {
+              "text": "CHAI *SPLIT* KARTE HAIN.",
+              "emotion": "smug",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.72, 0.47]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "caption": "Doom Raja bhi India aake Silk Board traffic aur ₹25k deposit dekh ke chai pe baith gaya.",
+  "hashtags": []
+}

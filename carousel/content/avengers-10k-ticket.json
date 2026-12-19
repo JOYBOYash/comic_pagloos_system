@@ -1,0 +1,232 @@
+{
+  "slug": "avengers-10k-ticket",
+  "title": "10K TICKET",
+  "handle": "@pagloouniverse",
+  "topic": "Indian multiplex VIP ticket illusion, OVR brand parody, ₹800 popcorn, and delulu auto-rickshaw arrival",
+  "angle": "Show-Don't-Tell visual parody: leather-jacket Guddu drops off in an auto thinking ₹10k buys OVR royal VIP status, finds every influencer in a flashy queue, gets a keychain + ₹800 tiny popcorn with a fly leaving his wallet",
+  "archetype": "trend-satire",
+  "characters": ["Guddu", "Bunty", "OVR Staff", "VIP Crowd"],
+  "storyboard": {
+    "big_idea": "Thinking a ₹10,000 OVR ticket + black leather jacket makes you a royal VIP, while getting dropped off in an auto and ending up with a plastic keychain, ₹800 tiny popcorn, and an empty wallet.",
+    "scenes": [
+      {
+        "slide": 1,
+        "scene": "OVR Royal Entry vs Auto-Rickshaw Reality",
+        "blocking": "Left: leather-jacket Guddu flexing gold VIP ticket under OVR marquee. Right: wide reveal showing the green-yellow auto-rickshaw puffing away behind him.",
+        "banter": "'₹10K VIP TICKET. FULL ROYAL TREATMENT.' -> silent auto-rickshaw reveal."
+      },
+      {
+        "slide": 2,
+        "scene": "The Crowded Luxury VIP Queue",
+        "blocking": "Top/Left: packed queue of flashy influencer Pagloos & flamboyant floral-velvet-coat Pagloo all holding gold VIP tickets. Bottom/Right: Guddu jaw dropped.",
+        "banter": "'HM BHI ₹10K VIP HAIN BRO.' -> 'YE SAB BHI V.I.P HAIN?!'"
+      },
+      {
+        "slide": 3,
+        "scene": "OVR Interval Loot: Keychains + ₹800 Popcorn + Wallet Fly",
+        "blocking": "Top: OVR uniformed staff tossing keychains in background + handing tiny popcorn beside ₹800 sign. Bottom: empty wallet with cartoon fly buzzing out.",
+        "banter": "'SMALL POPCORN: ₹800 SIR.' -> silent fly-out-of-wallet reveal (*BUZZZ*)."
+      },
+      {
+        "slide": 4,
+        "scene": "Hall Reality vs Chai-Samosa Bunty",
+        "blocking": "Left: slumped leather-jacket Guddu clutching keychain & tiny popcorn. Right: relaxed Bunty with cutting chai & samosa deadpan side-eyeing.",
+        "banter": "'AGLA BAAR SIRF O.T.T.' -> 'KEYCHAIN TOH VIP HAI BRO.'"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "layout": "split_v",
+      "title": "10K TICKET",
+      "cells": [
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-01-auto-vip.png",
+          "crop": [0.02, 0.0, 0.78, 1.0],
+          "centering": [0.48, 0.55],
+          "bubbles": [
+            {
+              "text": "₹10K *VIP* TICKET.\nROYAL FEEL TODAY!",
+              "emotion": "smug",
+              "box": [0.06, 0.04, 0.88, 0.14],
+              "tail": [0.55, 0.43]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-01-auto-vip.png",
+          "crop": [0.67, 0.18, 1.0, 0.92],
+          "centering": [0.52, 0.60],
+          "bubbles": [],
+          "sfx": [
+            {
+              "text": "PUTT-PUTT!",
+              "pos": [0.52, 0.34],
+              "angle": -10,
+              "size": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "split_v",
+      "cells": [
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-02-ranveer-queue.png",
+          "crop": [0.43, 0.04, 1.0, 0.96],
+          "centering": [0.50, 0.56],
+          "bubbles": [
+            {
+              "text": "HUM BHI *₹10K VIP*\nHAIN BRO!",
+              "emotion": "smug",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.22, 0.44]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-02-ranveer-queue.png",
+          "crop": [0.0, 0.04, 0.50, 0.98],
+          "centering": [0.46, 0.58],
+          "bubbles": [
+            {
+              "text": "YE *SAB* BHI\nV.I.P HAIN?!",
+              "emotion": "panic",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.42, 0.47]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "manga_3_top",
+      "cells": [
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-03-ovr-wallet-fly.png",
+          "crop": [0.32, 0.20, 0.88, 0.72],
+          "centering": [0.50, 0.50],
+          "bubbles": [
+            {
+              "text": "FREE *KEYCHAIN* LO SIR!",
+              "box": [0.06, 0.04, 0.88, 0.17],
+              "tail": [0.68, 0.34]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-03-ovr-wallet-fly.png",
+          "crop": [0.46, 0.44, 1.0, 0.96],
+          "centering": [0.52, 0.52],
+          "bubbles": [
+            {
+              "text": "SMALL POPCORN? *₹800* SIR!",
+              "emotion": "angry",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.60, 0.28]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-03-ovr-wallet-fly.png",
+          "crop": [0.0, 0.46, 1.0, 0.98],
+          "centering": [0.50, 0.50],
+          "bubbles": [],
+          "sfx": [
+            {
+              "text": "BUZZZ...",
+              "pos": [0.44, 0.36],
+              "angle": -14,
+              "size": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "split_v",
+      "cells": [
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-04-hall-bunty.png",
+          "crop": [0.0, 0.08, 0.50, 0.98],
+          "centering": [0.48, 0.58],
+          "bubbles": [
+            {
+              "text": "AGLA BAAR\nSIRF *O.T.T.*",
+              "emotion": "whisper",
+              "box": [0.06, 0.04, 0.88, 0.14],
+              "tail": [0.52, 0.36]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-04-hall-bunty.png",
+          "crop": [0.50, 0.08, 1.0, 0.98],
+          "centering": [0.50, 0.58],
+          "bubbles": [
+            {
+              "text": "*KEYCHAIN* TOH\nVIP HAI BRO.",
+              "emotion": "smug",
+              "box": [0.06, 0.04, 0.88, 0.14],
+              "tail": [0.44, 0.34]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "grid_2x2",
+      "title": "10K TICKET",
+      "footer": "@pagloouniverse",
+      "cells": [
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-01-auto-vip.png",
+          "bubbles": [
+            {
+              "text": "₹10K *VIP* FEEL!",
+              "emotion": "smug",
+              "box": [0.07, 0.05, 0.86, 0.18],
+              "tail": [0.52, 0.40]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-02-ranveer-queue.png",
+          "bubbles": [
+            {
+              "text": "YE *SAB* BHI VIP HAIN?!",
+              "emotion": "panic",
+              "box": [0.07, 0.05, 0.86, 0.18],
+              "tail": [0.20, 0.48]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-03-ovr-wallet-fly.png",
+          "bubbles": [
+            {
+              "text": "POPCORN: *₹800* SIR!",
+              "emotion": "angry",
+              "box": [0.07, 0.05, 0.86, 0.18],
+              "tail": [0.78, 0.50]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/avengers-10k-ticket/scene-04-hall-bunty.png",
+          "bubbles": [
+            {
+              "text": "AGLA BAAR *O.T.T.*",
+              "emotion": "whisper",
+              "box": [0.07, 0.05, 0.86, 0.18],
+              "tail": [0.30, 0.36]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "caption": "₹10,000 ki VIP ticket + ₹800 popcorn, par drop toh auto mein hi hua na bro?",
+  "hashtags": []
+}

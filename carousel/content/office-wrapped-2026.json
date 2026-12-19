@@ -1,0 +1,241 @@
+{
+  "slug": "office-wrapped-2026",
+  "title": "OFFICE WRAPPED",
+  "handle": "@pagloouniverse",
+  "topic": "2026 Office Wrapped employee surveillance vs Desi WFH habits",
+  "angle": "POV laptop Wrapped format: squircle startup frog Chinki expects a promotion recap, only to see 'Am I audible?' 1206x, Naukri open 290 days, Maggi cam-off calls, AI sick-leave prompts, and cheerful layoff notice",
+  "archetype": "consumer-frustration",
+  "characters": ["Chinki", "Bunty"],
+  "storyboard": {
+    "big_idea": "HR sends a cheerful Spotify-Wrapped style '2026 Office Wrapped' recap that turns invasive WFH tracking (job-hunting tabs, cam-off Maggi, 'Am I audible?') into a festive celebration ending in a casual layoff.",
+    "scenes": [
+      {
+        "slide": 1,
+        "scene": "Opening '2026 Office Wrapped' -> Stat #1 ('Am I Audible?')",
+        "blocking": "Top: Excited Chinki clicking laptop. Bottom: Bright Wrapped stat card '1,206x AM I AUDIBLE?'",
+        "banter": "'2026 WORK WRAPPED! PROMOTION PAKKA!' -> '1,206 BAAR: AM I AUDIBLE?'"
+      },
+      {
+        "slide": 2,
+        "scene": "Invasive Wrapped Cards (Naukri Tab + Cam-Off Maggi)",
+        "blocking": "Top-left: Naukri card 290 days. Top-right: Cam-off noodle bowl 189 calls. Bottom: Sweating Chinki panics.",
+        "banter": "'NAUKRI OPEN: 290 DAYS!' -> 'CAM OFF MAGGI: 189 CALLS!' -> 'YE SAB TRACK HO RAHA THA?!'"
+      },
+      {
+        "slide": 3,
+        "scene": "AI Prompts Exposed Next to Deadpan Bunty",
+        "blocking": "Left: AI sick leave & plumber icons. Right: Bunty with cutting chai deadpan.",
+        "banter": "'AI PROMPT: MONDAY SICK LEAVE!' -> '10X PRODUCTIVITY HO GAYI BRO.'"
+      },
+      {
+        "slide": 4,
+        "scene": "Festive Confetti Layoff Finale",
+        "blocking": "Left: Confetti 'GOODBYE 2027' screen. Right: Frozen blank Chinki clutching BLR ID card.",
+        "banter": "'THANK YOU FOR 2026! NO WORK IN 2027!' -> 'LAPTOP FRIDAY RETURN KAR DENA.'"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "layout": "split_v",
+      "title": "OFFICE WRAPPED",
+      "cells": [
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-01-wrapped-launch.png",
+          "crop": [0.02, 0.04, 0.56, 0.96],
+          "centering": [0.46, 0.56],
+          "bubbles": [
+            {
+              "text": "2026 *WRAPPED* AAYA!\nPROMOTION PAKKA!",
+              "emotion": "smug",
+              "voice": "chinki",
+              "reel_sfx": "yeahh-boy-meme-sfx",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.46, 0.42]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-01-wrapped-launch.png",
+          "crop": [0.54, 0.06, 1.0, 0.96],
+          "centering": [0.52, 0.56],
+          "bubbles": [
+            {
+              "text": "*\"AM I AUDIBLE?\"*\n1,206 TIMES. WE HEARD YOU.",
+              "emotion": "normal",
+              "reel_sfx": "discord-calling-sfx",
+              "box": [0.06, 0.04, 0.88, 0.16],
+              "tail": [0.54, 0.48]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "manga_3_top",
+      "cells": [
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-02-tracked-stats.png",
+          "crop": [0.02, 0.04, 0.54, 0.60],
+          "centering": [0.50, 0.50],
+          "bubbles": [
+            {
+              "text": "TOP TAB: *NAUKRI*\n290 DAYS STRAIGHT!",
+              "emotion": "smug",
+              "reel_sfx": "sus-sfx",
+              "box": [0.06, 0.04, 0.88, 0.20],
+              "tail": [0.48, 0.44]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-02-tracked-stats.png",
+          "crop": [0.46, 0.04, 0.98, 0.60],
+          "centering": [0.50, 0.50],
+          "bubbles": [
+            {
+              "text": "CAM-OFF *MAGGI*:\n189 ZOOM CALLS!",
+              "emotion": "normal",
+              "reel_sfx": "error-sfx",
+              "box": [0.06, 0.04, 0.88, 0.20],
+              "tail": [0.52, 0.44]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-02-tracked-stats.png",
+          "crop": [0.06, 0.36, 0.94, 0.98],
+          "centering": [0.50, 0.56],
+          "bubbles": [
+            {
+              "text": "YE SAB *TRACK* HO RAHA THA?!",
+              "emotion": "panic",
+              "reel_sfx": "funny-faah-sfx",
+              "box": [0.08, 0.04, 0.84, 0.16],
+              "tail": [0.48, 0.38]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "split_v",
+      "cells": [
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-03-ai-prompt-leak.png",
+          "crop": [0.0, 0.04, 0.56, 0.98],
+          "centering": [0.46, 0.56],
+          "bubbles": [
+            {
+              "text": "TOP AI PROMPT:\n*MONDAY* SICK LEAVE!",
+              "emotion": "angry",
+              "reel_sfx": "funny-vine-boom-sfx",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.48, 0.44]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-03-ai-prompt-leak.png",
+          "crop": [0.46, 0.04, 1.0, 0.98],
+          "centering": [0.54, 0.56],
+          "bubbles": [
+            {
+              "text": "PRODUCTIVITY *10X*\nHO GAYI BRO.",
+              "emotion": "smug",
+              "reel_sfx": "funny-sarcastic-evil-laugh-sfx",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.54, 0.42]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "split_v",
+      "cells": [
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-04-happy-layoff.png",
+          "crop": [0.0, 0.04, 0.52, 0.98],
+          "centering": [0.46, 0.56],
+          "bubbles": [
+            {
+              "text": "THANKS FOR 2026!\n*NO NEED* IN 2027!",
+              "emotion": "shout",
+              "reel_sfx": "glitch-effect-sfx",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.48, 0.52]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-04-happy-layoff.png",
+          "crop": [0.48, 0.04, 1.0, 0.98],
+          "centering": [0.54, 0.56],
+          "bubbles": [
+            {
+              "text": "LAPTOP *FRIDAY*\nRETURN KARNA HAI?!",
+              "emotion": "whisper",
+              "reel_sfx": "failure-trumpet-sfx",
+              "box": [0.06, 0.04, 0.88, 0.15],
+              "tail": [0.52, 0.46]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "grid_2x2",
+      "title": "OFFICE WRAPPED",
+      "footer": "@pagloouniverse",
+      "cells": [
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-01-wrapped-launch.png",
+          "bubbles": [
+            {
+              "text": "*AM I AUDIBLE?* 1,206x",
+              "emotion": "smug",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.30, 0.40]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-02-tracked-stats.png",
+          "bubbles": [
+            {
+              "text": "NAUKRI: *290 DAYS!*",
+              "emotion": "panic",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.48, 0.44]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-03-ai-prompt-leak.png",
+          "bubbles": [
+            {
+              "text": "AI *SICK LEAVE* PRO!",
+              "emotion": "angry",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.70, 0.40]
+            }
+          ]
+        },
+        {
+          "art": "carousel/content/art/office-wrapped-2026/scene-04-happy-layoff.png",
+          "bubbles": [
+            {
+              "text": "RETURN *LAPTOP* FRIDAY.",
+              "emotion": "whisper",
+              "box": [0.07, 0.05, 0.86, 0.17],
+              "tail": [0.70, 0.40]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "caption": "2026 Office Wrapped aaya aur HR ne confetti ke saath laptop waapas maang liya — relatable?",
+  "hashtags": []
+}

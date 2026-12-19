@@ -1,13 +1,30 @@
-# secrets / local junk
+# Secrets & Python artifacts
 .env
 __pycache__/
-*.pyc
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
 
-# generated output (regenerate with: python carousel/scripts/carousel_run.py build <run>)
+# Working run & test scratch renders
+carousel/runs/*
+!carousel/runs/README.txt
+carousel/test-output/*
+!carousel/test-output/.gitkeep
+
+# Published batch outputs (reproducible from carousel/content/ + carousel/content/art/)
 carousel/output/*
-# ...but keep the finished example set — the README shows it
-!carousel/output/activate-laziness-myth
+!carousel/output/README.txt
 
-# working slide renders inside run folders (plan.json stays)
-carousel/runs/*/slides/
-carousel/runs/*/media/
+# Heavy / third-party vertical gameplay loops, music, and SFX (drop your own locally)
+videos/ref.mp4
+videos/backgrounds/*.mp4
+videos/backgrounds/*.mov
+videos/backgrounds/*.mkv
+videos/bgms/*.mp3
+videos/bgms/*.wav
+videos/bgms/*.m4a
+videos/sfx/*.mp3
+videos/sfx/*.wav
+videos/sfx/*.ogg
+videos/sfx/*.m4a
